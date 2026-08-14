@@ -3,6 +3,7 @@
 #include <vector>
 #include <algorithm>
 
+//The Big-O notation for binarySearch is O(n log n) and it should take around 20 iterations for 1 million objects
 int binarySearch(const std::vector<int>& v, int target)
 {
     int lo = 0;
@@ -52,7 +53,6 @@ int main(int argc, char* argv[])
 {
     std::vector<int> vectorNum;
     int targetNum = std::stoi(argv[1]);
-    std::cout << targetNum << std::endl;
     for (int i = 2; i < argc; i++)
     {
         vectorNum.push_back(std::stoi(argv[i]));
